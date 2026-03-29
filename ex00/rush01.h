@@ -6,17 +6,17 @@
 /*   By: evasili <evasili@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/29 13:50:13 by evasili           #+#    #+#             */
-/*   Updated: 2026/03/29 14:39:03 by evasili          ###   ########.fr       */
+/*   Updated: 2026/03/29 22:01:35 by evasili          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef RUSH01_H
-#define RUSH01_H
+# define RUSH01_H
 
-#include <unistd.h>
-#include <stdlib.h>
+# include <unistd.h>
+# include <stdlib.h>
 
-#define SIZE 4
+# define SIZE 4
 
 void	write_number(int n);
 void	print_grid(int **grid);
